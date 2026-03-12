@@ -1,0 +1,11 @@
+appId: com.yourname.yourapp
+productName: YourAppName
+directories:
+  output: release
+files:
+  - "dist/**/*"
+  - "electron/**/*"
+  - "package.json"
+extraResources:
+  - from: "public"
+    to: "public"

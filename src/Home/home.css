@@ -1,0 +1,23 @@
+.container1 button{
+  
+    background: #da7689;
+    height: 70px;
+    width:400px ;
+    text-align: center;
+    justify-content: center;
+    margin-left: 100px;
+    margin-top: 300px;
+    outline: 6px solid rgb(236, 35, 92);
+    border-radius: 50px;
+    font-size: 50px;
+  
+        font-weight: bold; /* Makes the text bold */
+        font-weight: 700;  /* Can also use numeric values (100 to 900) */
+   border: 6px solid #b81313c9;
+   box-shadow: 0 0 90px rgba(255, 255, 255, 0.5);
+   color: rgb(248, 234, 234);
+    text-shadow: 4px 4px 6px rgba(255, 255, 255, 0.3); /* Horizontal offset 2px, Vertical offset 2px, Blur radius 4px, Color rgba(0,0,0,0.3) */
+
+  
+  }
+

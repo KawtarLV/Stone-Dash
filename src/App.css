@@ -1,0 +1,20 @@
+body{
+  width: 800px; /* Match the Electron window width */
+  height: 600px;
+  background-image: url('/bg2.jpg'); 
+  background-repeat: no-repeat;
+ 
+ background-attachment: fixed;
+   
+
+  background-size: cover;
+  color: black;
+
+  justify-content: center;
+  align-items: center;
+}
+.container{
+  justify-content: center;
+  align-items: center;
+  
+}

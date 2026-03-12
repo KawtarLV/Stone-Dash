@@ -1,0 +1,51 @@
+.stone {
+  pointer-events: none; /* Stone doesn't interact with mouse */
+  position: absolute;
+  top: -80px; /* All stones start from the same height */
+  animation: fall 3s linear infinite; /* Fall repeatedly */
+  width: 50px; /* Example width */
+  height: 50px; /* Example height */
+}
+
+.stone img {
+  width: 100%; /* Ensure the image fits the stone container */
+  height: 100%;
+  border-radius: 50%; /* Make the stones circular */
+}
+
+.stone1, .stone2, .stone3 {
+  width: 60px; /* Example width */
+  height: 60px; /* Example height */
+}
+
+.stone1 {
+  left: 2vw; /* Adjust position */
+  animation-delay: 4s; /* Start immediately */
+}
+
+.stone2 {
+  left: 20vw;
+  animation-delay: 1.5s; /* Start after stone1 */
+}
+
+.stone3 {
+  left: 40vw;
+  animation-delay: 6s; /* Start after stone1 and stone2 are gone */
+}
+
+.stone-container {
+  position: relative;
+  width: 100vw; /* Full screen width */
+  height: 100vh; /* Full screen height */
+  overflow: hidden; /* Prevent stones from spilling outside the container */
+}
+
+/* Single animation for all */
+@keyframes fall {
+  0% {
+    top: -80px; /* Start above screen */
+  }
+  100% {
+    top: 100vh; /* Fall to the bottom of the screen */
+  }
+}
